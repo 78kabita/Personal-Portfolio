@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO Meta Tags -->
+    <meta
+      name="description"
+      content="A simple HTML-only website for roadmap.sh frontend"
+    />
+    <meta name="keywords" content="Frontend Projects, HTML, Roadmap.sh" />
+    <meta name="author" content="kabi" />
+    <title>Basic HTML Website</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div>
+        <h3>Kabita Narzary</h3>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="articles.html">Articles</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="contact">
+        <h2>Contact Me</h2>
+        <form action="submit" method="post">
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required />
+
+          <label for="email">Email:</label>
+          <input type="text" id="email" name="email" required />
+
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </form>
+        <button type="submit">Send Message</button>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; all rights reserved 2026</p>
+    </footer>
+  </body>
+</html>
